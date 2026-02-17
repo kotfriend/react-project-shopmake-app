@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import itemsData from "./itemsData";
-import CatalogMenu from "./catalogMenu";
+import CatalogMenu from "./CatalogMenu";
 import ItemsField from "./ItemsField";
 import ItemModal from "./ItemModal";
 import FavoritesModal from "./FavoritesModal";

@@ -1,4 +1,4 @@
-import ShopMake from "./shopMake/shopMake";
+import ShopMake from "./shopMake/ShopMake";
 
 export default function App() {
   return (
